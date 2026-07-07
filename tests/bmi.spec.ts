@@ -1,0 +1,36 @@
+import { test, expect } from '@playwright/test';
+
+test('test calculator', async ({ page }) => {
+  await page.goto('https://www.calculator.net/bmi-calculator.html');
+  await page.locator('#cage').click();
+  await page.locator('#cage').click();
+  await page.locator('#cage').fill('20');
+  await page.getByText('home / fitness & health / bmi calculatorPrint BMI Calculator US Units Metric').click();
+  await page.locator('#cheightmeter').dblclick();
+  await page.locator('#cheightmeter').fill('163');
+  await page.locator('#ckg').dblclick();
+  await page.locator('#ckg').fill('59');
+  await page.getByText('home / fitness & health / bmi calculatorPrint BMI Calculator US Units Metric').click();
+  await page.getByRole('button', { name: 'Calculate' }).click();
+  await page.locator('#ckg').click();
+  await page.locator('#ckg').fill('61');
+  await page.getByRole('button', { name: 'Calculate' }).click();
+  await page.locator('#metricheightweight').click();
+  await page.locator('#ckg').click();
+  await page.locator('#cheightmeter').dblclick();
+  await page.locator('#cheightmeter').fill('164');
+  await page.getByText('home / fitness & health / bmi calculatorPrint BMI Calculator US Units Metric').click();
+  await page.locator('#cheightmeter').click();
+  await page.locator('#cheightmeter').fill('165');
+  await page.getByText('home / fitness & health / bmi calculatorPrint BMI Calculator US Units Metric').click();
+  await page.locator('#ckg').dblclick();
+  await page.locator('#ckg').fill('59');
+  await page.getByText('home / fitness & health / bmi calculatorPrint BMI Calculator US Units Metric').click();
+  await page.getByRole('button', { name: 'Calculate' }).click();
+  await page.locator('#ckg').dblclick();
+  await page.locator('#ckg').fill('60');
+  await page.getByText('home / fitness & health / bmi calculatorPrint BMI Calculator US Units Metric').click();
+  await page.getByRole('button', { name: 'Calculate' }).click();
+  await page.locator('label:nth-child(2) > .rbmark').click();
+  await page.getByRole('button', { name: 'Calculate' }).click();
+});
