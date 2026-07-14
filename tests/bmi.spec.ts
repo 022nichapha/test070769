@@ -12,7 +12,7 @@ test('test calculate', async ({ page }) => {
   await page.locator('#cage').dblclick();
   await page.locator('#cage').fill('21');
   await page.locator('#cheightmeter').dblclick();
-  await page.locator('#cheightmeter').fill('173');
+  await page.locator('#cheightmeter').fill('165');
   await page.locator('#ckg').dblclick();
   await page.locator('#ckg').fill('60');
   await page.getByRole('button', { name: 'Calculate' }).click();
